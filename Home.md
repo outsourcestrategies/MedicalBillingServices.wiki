@@ -1,1 +1,1 @@
-Welcome to the MedicalBillingServices wiki!
+Welcome to the Medical Billing Services wiki!
